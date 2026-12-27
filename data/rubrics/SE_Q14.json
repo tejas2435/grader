@@ -1,0 +1,29 @@
+{
+  "question_id": "SE_Q14",
+  "topic": "software_estimation",
+  "max_marks": 5,
+  "command_word": "calculate",
+  "question_type": "numerical",
+  "numerical": true,
+  "numerical_config": {
+    "formula": "cocomo",
+    "formula_params": {"project_type": "organic", "kloc": 32}
+  },
+  "model_answer": "Organic COCOMO: E = 2.4 * 32^1.05 = 92.8 PM, D = 2.5 * E^0.38 = 14.1 months.",
+  "criteria": [
+    {
+      "id": "c1",
+      "desc": "correct formula with a=2.4, b=1.05",
+      "marks": 2,
+      "type": "procedure",
+      "steps": ["identify organic coefficients", "apply E = a * KLOC^b"]
+    },
+    {"id": "c2", "desc": "effort ~ 92.8", "marks": 2, "type": "final_answer"},
+    {"id": "c3", "desc": "time ~ 14.1", "marks": 1, "type": "final_answer"}
+  ],
+  "anchors": {
+    "0": "E = 2.4 * 32^1.05 = 100 (wrong)",
+    "mid": "E = 2.4 * 32^1.05 = 92.8, no time calculated",
+    "full": "E = 2.4 * 32^1.05 = 92.8 PM, D = 2.5 * 92.8^0.38 = 14.1 months"
+  }
+}

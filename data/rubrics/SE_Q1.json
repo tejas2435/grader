@@ -1,0 +1,17 @@
+{
+  "question_id": "SE_Q1",
+  "topic": "sdlc_basics",
+  "max_marks": 2,
+  "command_word": "define",
+  "question_type": "definition",
+  "model_answer": "Software Engineering is the systematic application of engineering principles to software development, including requirements, design, implementation, testing, and maintenance.",
+  "criteria": [
+    {"id": "c1", "desc": "systematic approach", "marks": 1, "type": "concept"},
+    {"id": "c2", "desc": "covers lifecycle phases", "marks": 1, "type": "concept"}
+  ],
+  "anchors": {
+    "0": "Software engineering is about writing code.",
+    "mid": "Software engineering uses engineering principles to build software.",
+    "full": "Software engineering is the systematic application of engineering principles to all phases of software development including requirements, design, implementation, testing, and maintenance."
+  }
+}

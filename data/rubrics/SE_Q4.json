@@ -1,0 +1,22 @@
+{
+  "question_id": "SE_Q4",
+  "topic": "sdlc_comparison",
+  "max_marks": 5,
+  "command_word": "compare",
+  "question_type": "comparison",
+  "comparison": true,
+  "model_answer": "Waterfall vs Agile comparison across flexibility, documentation, feedback, delivery, and risk.",
+  "criteria": [],
+  "expected_pairs": [
+    {"criterion": "flexibility", "left_expected": "rigid", "right_expected": "flexible", "marks": 1},
+    {"criterion": "documentation", "left_expected": "heavy", "right_expected": "minimal", "marks": 1},
+    {"criterion": "feedback", "left_expected": "late", "right_expected": "continuous", "marks": 1},
+    {"criterion": "delivery", "left_expected": "once", "right_expected": "incremental", "marks": 1},
+    {"criterion": "risk", "left_expected": "high", "right_expected": "managed", "marks": 1}
+  ],
+  "anchors": {
+    "0": "Waterfall and Agile are different.",
+    "mid": "Waterfall is rigid, Agile is flexible.",
+    "full": "Waterfall is rigid sequential with heavy documentation and late feedback; Agile is flexible iterative with minimal documentation, continuous feedback, and incremental delivery."
+  }
+}

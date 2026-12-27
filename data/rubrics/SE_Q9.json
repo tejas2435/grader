@@ -1,0 +1,27 @@
+{
+  "question_id": "SE_Q9",
+  "topic": "software_testing",
+  "max_marks": 10,
+  "command_word": "explain",
+  "question_type": "descriptive",
+  "diagram_required": false,
+  "model_answer": "Testing levels: unit, integration, system, acceptance.",
+  "criteria": [
+    {"id": "c1", "desc": "unit testing - modules, by developers", "marks": 2, "type": "concept"},
+    {"id": "c2", "desc": "integration - interfaces between modules", "marks": 2, "type": "concept"},
+    {"id": "c3", "desc": "system testing - against requirements", "marks": 2, "type": "concept"},
+    {"id": "c4", "desc": "acceptance - customer validation", "marks": 2, "type": "concept"},
+    {
+      "id": "c5",
+      "desc": "correct order",
+      "marks": 2,
+      "type": "procedure",
+      "steps": ["unit", "integration", "system", "acceptance"]
+    }
+  ],
+  "anchors": {
+    "0": "Testing is done to find bugs.",
+    "mid": "There are 4 types: unit, integration, system, acceptance.",
+    "full": "Unit tests modules. Integration tests interfaces. System tests full software. Acceptance tests customer validation. In that order."
+  }
+}

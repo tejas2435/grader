@@ -1,0 +1,33 @@
+{
+  "question_id": "SE_Q3",
+  "topic": "sdlc_models",
+  "max_marks": 10,
+  "command_word": "explain",
+  "question_type": "diagram_heavy",
+  "diagram_required": true,
+  "diagram_marks": 5,
+  "model_answer": "The Waterfall model is a linear sequential software development model. Phases: requirements analysis, system design, implementation, testing, deployment, and maintenance. Each phase must be completed before the next begins.",
+  "criteria": [
+    {
+      "id": "c1",
+      "desc": "lists all 6 phases in order",
+      "marks": 2,
+      "type": "procedure",
+      "steps": ["requirements", "design", "implementation", "testing", "deployment", "maintenance"]
+    },
+    {"id": "c2", "desc": "explains sequential nature", "marks": 1, "type": "concept"},
+    {"id": "c3", "desc": "mentions inflexibility as limitation", "marks": 1, "type": "concept"},
+    {"id": "c4", "desc": "mentions documentation-heavy nature", "marks": 1, "type": "concept"}
+  ],
+  "diagram_criterion": {
+    "id": "d1",
+    "desc": "Waterfall diagram with phases",
+    "marks": 5,
+    "grading": "MANUAL_FLAG"
+  },
+  "anchors": {
+    "0": "Waterfall model is used for software.",
+    "mid": "Waterfall has phases: requirements, design, coding, testing.",
+    "full": "Waterfall is linear sequential with 6 phases. It is documentation-heavy and inflexible to change."
+  }
+}
